@@ -1,0 +1,16 @@
+# docker-compose.yml
+
+services:
+  bot:
+    build: .
+    container_name: mi-bot-telegram
+    
+    volumes:
+      - bot-data:/app/data
+      
+    env_file:
+      - .env
+    restart: unless-stopped
+
+volumes:
+  bot-data:

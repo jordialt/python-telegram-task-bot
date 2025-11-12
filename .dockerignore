@@ -1,0 +1,14 @@
+
+venv/
+
+
+.git/
+.gitignore
+__pycache__/
+
+
+.env
+
+
+tasks.db
+tasks.db-journal
